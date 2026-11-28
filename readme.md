@@ -83,9 +83,9 @@ Sales Representatives made up 18.8% of the Sales department’s workforce but ac
 
 Attrition was highest among early-tenure employees at Job Level 1. Among employees with two years or less at the company, the attrition rate was 36.74% at Job Level 1 and 20.00% at Job Level 2. Job Level 1 continued to show elevated attrition among employees with more than two years at the company, recording a rate of 20.39%. It was the only job level above the company-wide attrition rate within this tenure group. These findings indicate that Job Level 1 employees experienced elevated attrition across tenure groups, with the highest rate occurring among those in their first two years with the organization.
 
-### 5. Job Satisfaction produced the strongest survey pattern, but the evidence was not conclusive
+### 5. Environment Satisfaction showed the strongest association with attrition
 
-Of the four survey measures examined, Job Satisfaction displayed the strongest negative linear relationship with attrition. Lower satisfaction responses were associated with higher attrition rates, and the model explained approximately 89% of the variation across the four aggregated response categories. However, the relationship was not statistically significant at the 5% level (p = .056). Given the small number of aggregated response categories, this finding should be interpreted as a notable descriptive pattern rather than conclusive statistical evidence.
+Four chi-square tests of independence were conducted to evaluate whether attrition status was associated with employee responses to Environment Satisfaction, Job Satisfaction, Work-Life Balance, and Relationship Satisfaction. Statistically significant associations were found for Environment Satisfaction, Job Satisfaction, and Work-Life Balance. These results remained significant after applying a Bonferroni-adjusted significance level of .0125. Environment Satisfaction showed the strongest association with attrition, although its effect size was still small (Cramér’s V = .124). Relationship Satisfaction was the only survey measure that did not show a statistically significant association with attrition. Overall, the findings suggest that employee experiences were associated with attrition in this dataset, but none of the survey measures had a strong relationship with whether or not an employee left the organization.
 
 ## Recommendations
 
@@ -101,6 +101,6 @@ Develop a structured retention program for Job Level 1 employees during their fi
 
 Conduct interviews with current Sales Representatives and review exit feedback from former employees to identify the conditions contributing to the role’s 39.6% attrition rate. The investigation should examine factors such as workload, compensation, job expectations, and advancement opportunities. Based on the findings, the organization could introduce a targeted retention initiative and compare subsequent results with the role’s historical attrition rate.
 
-### Continue investigating Job Satisfaction
+### Prioritize further investigation of Environment Satisfaction
 
-Use periodic employee surveys to determine whether the observed relationship between Job Satisfaction and attrition persists as additional data are collected. Survey results should be reviewed alongside overtime status and employee tenure to help identify groups that may require attention. Because the current statistical evidence was not conclusive, further investigation should take place before attributing attrition to Job Satisfaction or implementing any broad organization-wide response.
+Use follow-up survey questions and employee feedback to identify the workplace conditions contributing to low Environment Satisfaction ratings. The investigation should examine whether low ratings are concentrated within particular departments or job roles and determine which concerns employees consider most important. Because the observed association with attrition was small, the organization should identify the underlying issues before testing targeted improvements and monitoring whether survey responses and retention improve.
