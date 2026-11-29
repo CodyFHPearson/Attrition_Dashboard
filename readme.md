@@ -2,17 +2,17 @@
 
 ## Project Summary
 
-For this project, I assumed the role of an HR Data Analyst for IBM and was tasked with developing an interactive dashboard to analyze employee attrition across several workforce metrics. The dashboard allows stakeholders to evaluate key performance indicators relating to current and former employees, examine the relationship between career progression and attrition, and explore how employee survey responses relate to attrition.
+For this project, I assumed the role of an HR Data Analyst for IBM that was tasked with developing an interactive dashboard to analyze employee attrition across several workforce metrics. The dashboard allows stakeholders to evaluate key performance indicators relating to current and former employees, examine the relationship between career progression and attrition, and explore how employee survey responses relate to attrition.
 
 In addition to developing the dashboard, I was provided with a series of business questions to investigate. Based on the results, I identified key insights and developed actionable recommendations intended to support employee-retention efforts.
 
 ## Disclaimer
 
-This dashboard and its accompanying analysis use the fictional “IBM HR Analytics Employee Attrition & Performance” dataset obtained from Kaggle. This independent portfolio project is not affiliated with or endorsed by IBM. The project was completed solely to demonstrate my data-analysis and Tableau skills.
+This dashboard and its accompanying analysis use the fictional “IBM HR Analytics Employee Attrition & Performance” dataset obtained from Kaggle. This is a independent portfolio project and is not affiliated with or endorsed by IBM. The project was completed solely to demonstrate my data-analysis and Tableau skills.
 
 ## Dashboard Purpose
 
-The purpose of this dashboard is to provide stakeholders with an overview of employee attrition and the ability to investigate workforce factors that may be associated with employees leaving the organization. The Overview section presents company-wide attrition metrics, compares the average income and tenure of current and former employees, and shows differences in attrition and workforce size across departments.
+The purpose of this dashboard is to provide stakeholders with an overview of employee attrition as well as the ability to investigate workforce factors that may be associated with attrition. The Overview section presents company-wide attrition metrics, compares the average income and tenure of current and former employees, and shows differences in attrition and workforce size across departments.
 
 The dashboard also allows stakeholders to examine how attrition relates to career progression, job level, employee survey responses, and job role. Interactive department and overtime filters, along with selectable career-progression and survey metrics, enable users to explore specific employee groups and identify areas that may warrant further investigation or targeted retention efforts.
 
@@ -35,15 +35,12 @@ The dashboard also allows stakeholders to examine how attrition relates to caree
 
 - Display attrition-rate trends for three career-progression metrics: Years at Company, Years in Current Role, and Years Since Last Promotion.
 - Allow users to switch between the three career-progression metrics.
-- Highlight areas of particularly high or low attrition as each career-progression metric relates to job level.
 - Display workforce size to provide context for the attrition rates shown.
 
 ### Survey-Response Analysis
 
-- Display attrition-rate trends for four employee survey measures: Environment Satisfaction, Job Satisfaction, Relationship Satisfaction, and Work-Life Balance.
+- Display attrition-rate trends for the four employee survey measures: Environment Satisfaction, Job Satisfaction, Relationship Satisfaction, and Work-Life Balance.
 - Allow users to switch between the four survey measures.
-- Highlight areas of particularly high or low attrition across survey responses and job roles.
-- Display the number of responses represented by each job-role result.
 
 ## Analytical Questions
 
@@ -69,7 +66,7 @@ The analysis was designed to answer the following questions:
 
 ### 1. Overtime employees experienced substantially higher attrition
 
-Employees working overtime had an attrition rate of 30.53%, compared with 10.44% among employees who did not work overtime. Higher attrition among overtime employees was also consistently observed when the workforce was broken down by tenure and Job Satisfaction responses. Among Job Level 1 employees with no completed years in their current role, overtime employees had a 75% attrition rate across a workforce of 40, while employees who did not work overtime had a 29% rate across a workforce of 96. Among employees with two years or less at the company, overtime employees had a 51% attrition rate across a workforce of 104, compared with 20% across 238 employees who did not work overtime. Overtime employees also had higher attrition across every adequately represented Years at Company group and every Job Satisfaction response category. Overall, overtime was consistently associated with elevated attrition throughout the dataset.
+Employees working overtime had an attrition rate of 30.53%, compared with 10.44% among employees who did not work overtime. Among Job Level 1 employees with no completed years in their current role, overtime employees had a 75% attrition rate across a workforce of 40, while employees who did not work overtime had a 29% rate across a workforce of 96. Among employees with two years or less at the company, overtime employees had a 51% attrition rate across a workforce of 104, compared with 20% across 238 employees who did not work overtime. Overtime employees also had higher attrition across every adequately represented Years at Company group and every Job Satisfaction response category. Overall, overtime was consistently associated with elevated attrition throughout the dataset.
 
 ### 2. R&D combines the largest workforce with the lowest departmental attrition
 
@@ -93,13 +90,13 @@ Four chi-square tests of independence were conducted to evaluate whether attriti
 
 Conduct a review of overtime usage to determine which roles require or rely on it most frequently and why. Employee feedback should be collected to assess whether overtime reflects temporary staffing needs, persistent workload imbalances, or employee preferences. The organization could then test workload adjustments or additional staffing within heavily affected groups and monitor whether attrition declines.
 
-### Strengthen support for early-tenure employees at Job Level 1
+### Increase support for early-tenure employees at Job Level 1
 
 Develop a structured retention program for Job Level 1 employees during their first two years with the organization. The program should include regular manager check-ins, clearly communicated advancement requirements, and access to development opportunities. Retention rates should be monitored at key points throughout the first two years to identify when additional support may be needed.
 
-### Prioritize Sales Representatives for further investigation
+###  Further investigate Sales Representative Role
 
-Conduct interviews with current Sales Representatives and review exit feedback from former employees to identify the conditions contributing to the role’s 39.6% attrition rate. The investigation should examine factors such as workload, compensation, job expectations, and advancement opportunities. Based on the findings, the organization could introduce a targeted retention initiative and compare subsequent results with the role’s historical attrition rate.
+Conduct interviews with current Sales Representatives and review exit feedback from former employees to identify the conditions contributing to the role’s 39.6% attrition rate. The investigation should examine factors such as workload, overtime, compensation, job expectations, and advancement opportunities. Based on the findings, the organization could introduce a targeted retention initiative and compare subsequent results with the role’s historical attrition rate.
 
 ### Prioritize further investigation of Environment Satisfaction
 
